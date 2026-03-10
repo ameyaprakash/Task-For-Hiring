@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "318118943134",
+    "project_id": "task-for-hiring",
+    "storage_bucket": "task-for-hiring.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318118943134:android:6f96f0ee4ee937db475e8f",
+        "android_client_info": {
+          "package_name": "com.example.firebasetodo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgwi2PbxMNLVOGrzaO1naE5Gnkln3qwXM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
